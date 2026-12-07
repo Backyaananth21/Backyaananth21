@@ -6,9 +6,9 @@
 - I’m working on [cyber security].
 - [Computer science and engineering] — [Info institute of engineering]
 [2023] – [2027]
-- Languages: [e.g., Python]
-- Tools: [e.g., Git, VS Code]
-- Areas: [e.g., Data Analysis]
+- Languages: Python
+- Tools: Git, VS Code
+- Areas: Data Analysis
 - GitHub: https://github.com/Backyaananth21
 - LinkedIn: https://www.linkedin.com/in/backya-ananth-625410292/
 - Email: backyaananth@gmail.com
